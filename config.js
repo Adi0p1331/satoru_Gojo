@@ -176,6 +176,29 @@ const CONFIG = {
         fov: 75,                // Field of view
     },
 
+    // =================== DOMAIN EXPANSION (Cả 2 tay đóng) ===================
+    DOMAIN_EXPANSION: {
+        blackScreenDuration: 60,    // Số frame màn hình đen
+        fadeInDuration: 30,         // Thời gian mờ vào
+        fadeOutDuration: 30,        // Thời gian mờ ra
+        soundVolume: 0.7,           // Âm lượng (0-1)
+        recoveryFrame: 120,         // Tổng frame cho hiệu ứng
+    },
+
+    // =================== SUKUNA MALEVOLENT SHRINE (Cử chỉ tay) ===================
+    SUKUNA_EXPANSION: {
+        soundVolume: 0.7,           // Âm lượng (0-1)
+        // Audio sync timings (in seconds)
+        ryoikiTenkaiStart: 0.0,     // Ryōiki Tenkai section start
+        ryoikiTenkaiEnd: 9.0,       // Sukuna disappears here
+        fukumaMizushiStart: 10.0,   // Fukuma Mizushi section start (Malevolent Shrine appears)
+        fukumaMizushiEnd: 14.0,     // Audio ends
+        // Fade animations (in milliseconds)
+        fadeInDuration: 800,        // How long for image to fade in (ms)
+        fadeOutDuration: 600,       // How long for image to fade out (ms)
+        transitionDuration: 500,    // Transition between Sukuna → Shrine (ms)
+    },
+
     // =================== DEBUG ===================
     DEBUG: {
         showLandmarks: true,    // Hiện skeleton tay lên màn hình (true/false)
